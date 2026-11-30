@@ -1,4 +1,32 @@
 {
+  "pixel-office": {
+    "file": "pixel-office-portfolio.pdf",
+    "pages": 12,
+    "bytes": 2347620,
+    "github": "https://github.com/MaoEmong/pixel-office",
+    "updated": "2026-11-06"
+  },
+  "quality-workflow": {
+    "file": "quality-workflow-portfolio.pdf",
+    "pages": 7,
+    "bytes": 808771,
+    "github": "https://github.com/MaoEmong/emong-quality-workflow",
+    "updated": "2026-11-23"
+  },
+  "beattake": {
+    "file": "beattake-portfolio.pdf",
+    "pages": 8,
+    "bytes": 1226601,
+    "github": "https://github.com/MaoEmong/BeatTake",
+    "updated": "2026-11-24"
+  },
+  "kkokkoma-beat-expedition": {
+    "file": "kkokkoma-beat-expedition-portfolio.pdf",
+    "pages": 10,
+    "bytes": 3731663,
+    "github": "https://github.com/MaoEmong/kkokkoma-beat-expedition",
+    "updated": "2026-11-30"
+  },
   "flowmes": {
     "file": "flowmes-portfolio.pdf",
     "pages": 13,
@@ -34,33 +62,12 @@
     "github": "https://github.com/MaoEmong/ieum-portfolio-clean",
     "updated": "2026-11-01"
   },
-  "pixel-office": {
-    "file": "pixel-office-portfolio.pdf",
-    "pages": 12,
-    "bytes": 2347620,
-    "github": "https://github.com/MaoEmong/pixel-office",
-    "updated": "2026-11-06"
-  },
   "video-translator": {
     "file": "video-translator-portfolio.pdf",
     "pages": 7,
     "bytes": 149730,
     "github": "https://github.com/MaoEmong/video-translator",
     "updated": "2026-11-01"
-  },
-  "quality-workflow": {
-    "file": "quality-workflow-portfolio.pdf",
-    "pages": 7,
-    "bytes": 808771,
-    "github": "https://github.com/MaoEmong/emong-quality-workflow",
-    "updated": "2026-11-23"
-  },
-  "beattake": {
-    "file": "beattake-portfolio.pdf",
-    "pages": 8,
-    "bytes": 1226601,
-    "github": "https://github.com/MaoEmong/BeatTake",
-    "updated": "2026-11-24"
   },
   "synapse": {
     "file": "synapse-portfolio.pdf",

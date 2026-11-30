@@ -1,6 +1,7 @@
 import {readFileSync, existsSync} from 'node:fs';
 
 const catalog = [
+ {"id": "kkokkoma-beat-expedition", "repo": "kkokkoma-beat-expedition", "title": "꼬꼬마 박자 원정대", "category": "게임", "tagline": "아무 키 하나로 박자를 맞추며 떠나는 꼬마들의 모험", "stack": ["JavaScript", "HTML Canvas", "Web Audio", "Python"], "summary": "2026 saaskr 게임 어워드 출품용 리듬 턴제 RPG입니다. 네 막의 모험에서 동료를 만나고, 박자 하나로 전투와 미니게임을 진행합니다.", "features": [["한 번의 입력으로 리듬 전투", "캐릭터마다 다른 줄과 악기 소리로 공격을 표현합니다. 동시에 오는 노트는 아무 키 한 번으로 함께 처리합니다."], ["모험과 미니게임", "4막·전투 7회·미니게임 7종을 연결하고, 법사와 힐러가 합류하며 플레이가 달라지도록 구성했습니다."], ["잠시 멈추고 이어하기", "창 전환 시 자동으로 멈추고 카운트다운 뒤 음악과 노트를 함께 재개합니다. 막을 마칠 때 진행을 저장합니다."]], "imageNote": "타이틀, 전투, 동료 합류, 미니게임과 엔딩의 실제 게임 화면입니다.", "updated": "2026-11-30", "demo": "https://maoemong.github.io/rhythm-hero-test/", "demoLabel": "바로 플레이", "artbook": "https://github.com/MaoEmong/kkokkoma-beat-expedition/blob/main/docs/artbook/kkokkoma-artbook.pdf"},
  {id:'beattake',repo:'BeatTake',title:'BeatTake',category:'모바일',tagline:'주변에서 들은 소리로 그 자리에서 곡을 만들다',stack:['Flutter','Dart','Android','GitHub Pages','OpenAI API'],
  summary:'생활 소리를 녹음하고 다듬어 여러 트랙에 배치하는 음악 제작 앱입니다. 공개 웹에서 바로 체험할 수 있고 Android 설치 파일도 제공합니다.',
  catalogTitle:'Vibe Forge 2026 출품작 · BeatTake',
@@ -107,12 +108,12 @@ const catalog = [
  {id:'suika',repo:'SuikaGame_Unity',title:'수박게임 · Watermelon',category:'게임',tagline:'물리 충돌로 같은 과일을 합성하다',stack:['Unity','C#','2D Physics'],summary:'같은 단계의 과일을 충돌시켜 합성하는 2D 퍼즐 프로토타입입니다.',overview:'마우스로 위치를 정해 과일을 떨어뜨리고 같은 과일이 만날 때 다음 단계로 합성합니다. 점수와 상단 체류 시간에 따른 게임 종료를 연결합니다.',features:[['과일 생성과 드롭','상단 대기 과일의 좌우 이동과 클릭으로 떨어뜨리는 조작을 구현했습니다.'],['충돌과 합성','동일 단계 과일의 충돌을 감지하고 다음 단계 과일 생성과 점수 증가를 처리합니다.'],['종료와 초기화','상단 게임오버 라인 체류 시간을 확인하고 메뉴 복귀 시 필드를 정리합니다.']],decisions:[['물리 기반 상호작용','2D 물리와 충돌 이벤트로 과일의 움직임과 합성을 연결합니다.']],flow:['위치 선택','과일 드롭','충돌·합성','점수·종료'],scope:'랭킹 패널은 있지만 실제 랭킹 로딩·저장·서버 연동은 구현 범위 밖입니다. README에는 자동화 테스트가 없다고 명시되어 있습니다.',imageNote:'공개 README의 프로토타입 화면입니다.',followup:['동시 충돌·중복 합성 방지와 종료 시점의 검증 사례 추가'],priority:'보통'},
 ];
 
-export const site={name:'EMONG',englishName:'EMONG',github:'https://github.com/MaoEmong',blog:'https://devmong.inblog.io/',url:'https://maoemong.github.io',updated:'2026-11-23'};
+export const site={name:'EMONG',englishName:'EMONG',github:'https://github.com/MaoEmong',blog:'https://devmong.inblog.io/',url:'https://maoemong.github.io',updated:'2026-11-30'};
 
 
-export const selectedIds = ['flowmes','ems','commerce','support-desk','ieum','pixel-office','video-translator','quality-workflow','beattake','synapse','travel','langgraph-rag','haru'];
-const featuredIds = new Set(selectedIds.slice(0, 9));
-const details = Object.assign({}, ...['business','products','supporting','flowmes','quality-workflow','beattake'].map(name => {
+export const selectedIds = ['pixel-office','quality-workflow','beattake','kkokkoma-beat-expedition','flowmes','ems','commerce','support-desk','ieum','video-translator','synapse','travel','langgraph-rag','haru'];
+const featuredIds = new Set(selectedIds.slice(0, 10));
+const details = Object.assign({}, ...['business','products','supporting','flowmes','quality-workflow','beattake','kkokkoma'].map(name => {
   const file = new URL(`./details/${name}.json`, import.meta.url);
   return existsSync(file) ? JSON.parse(readFileSync(file, 'utf8')) : {};
 }));
