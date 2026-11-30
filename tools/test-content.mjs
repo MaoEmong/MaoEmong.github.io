@@ -3,13 +3,30 @@ import assert from 'node:assert/strict';
 import fs from 'node:fs/promises';
 import {projects} from '../data/projects.mjs';
 
-const expected=['flowmes','ems','commerce','support-desk','ieum','pixel-office','video-translator','quality-workflow','beattake','synapse','travel','langgraph-rag','haru'];
-test('public catalog leads with FlowMES and identifies BeatTake as a Vibe Forge entry',async()=>{
+const expected=['pixel-office','quality-workflow','beattake','kkokkoma-beat-expedition','flowmes','ems','commerce','support-desk','ieum','video-translator','synapse','travel','langgraph-rag','haru'];
+test('competition projects retain their event context and the game has one source/play entry',async()=>{
+  const find=id=>projects.find(p=>p.id===id);
+  assert.match(find('quality-workflow').title,/AX 인재전쟁 W03/);
+  assert.match(JSON.stringify(find('quality-workflow').detail.facts),/ONLINE 1회차/);
+  assert.match(JSON.stringify(find('beattake').detail.facts),/Vibe Forge 2026/);
+  const game=find('kkokkoma-beat-expedition');
+  assert.match(JSON.stringify(game.detail.facts),/2026 saaskr 게임 어워드/);
+  assert.equal(game.repo,'kkokkoma-beat-expedition');
+  assert.equal(game.demo,'https://maoemong.github.io/rhythm-hero-test/');
+  assert.equal(projects.filter(p=>['rhythm-hero-test','kkokkoma-beat-expedition'].includes(p.repo)).length,1);
+  const assets=JSON.parse(await fs.readFile(new URL('../data/assets.json',import.meta.url),'utf8'));
+  assert.equal(assets[game.id].images.length,6);
+  const html=await fs.readFile(new URL('../projects/'+game.id+'/index.html',import.meta.url),'utf8');
+  for(const image of assets[game.id].images) assert(html.includes(`src="${image.path}"`));
+  assert(html.includes(`href="${game.demo}"`));
+  assert(html.includes(`href="${game.artbook}"`));
+});
+test('public catalog leads with Pixel Office and identifies BeatTake as a Vibe Forge entry',async()=>{
   assert.deepEqual(projects.map(p=>p.id),expected);
-  assert.equal(projects.filter(p=>p.featured).length,9);
+  assert.equal(projects.filter(p=>p.featured).length,10);
   const main=await fs.readFile(new URL('../index.html',import.meta.url),'utf8');
-  assert.match(main, /href="\/projects\/beattake\/"[^>]*><span class="row-number">09<\/span><div class="row-content"><div class="row-heading"><h3>Vibe Forge 2026 출품작 · BeatTake<\/h3>/);
-  assert.match(main, /href="\/projects\/beattake\/"[^>]*><span class="nav-number">09<\/span><span>Vibe Forge 2026 출품작 · BeatTake<\/span>/);
+  assert.match(main, /href="\/projects\/beattake\/"[^>]*><span class="row-number">03<\/span><div class="row-content"><div class="row-heading"><h3>Vibe Forge 2026 출품작 · BeatTake<\/h3>/);
+  assert.match(main, /href="\/projects\/beattake\/"[^>]*><span class="nav-number">03<\/span><span>Vibe Forge 2026 출품작 · BeatTake<\/span>/);
 });
 test('BeatTake shows its six Korean screenshots and Synapse links to its design preview',async()=>{
   const base = new URL('../', import.meta.url);

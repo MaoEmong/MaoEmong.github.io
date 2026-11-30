@@ -1,9 +1,9 @@
 # EMONG 개발 포트폴리오
 
-웹·백엔드와 AI 서비스 중심으로 선정한 13개 프로젝트의 상세 기술 사례와 PDF를 제공하는 정적 GitHub Pages 사이트입니다.
+웹·백엔드, AI 도구, 앱과 게임 분야에서 선정한 14개 프로젝트의 상세 기술 사례와 PDF를 제공하는 정적 GitHub Pages 사이트입니다.
 
 - 사이트: https://maoemong.github.io/
-- 대표: FlowMES, EMS, 이커머스, Support Desk, 이음, 픽셀 오피스, Video Translator, AX 인재전쟁 W03 · 품질 회수와 재공급, BeatTake
+- 대표: 픽셀 오피스, AX 인재전쟁 W03 · 품질 회수와 재공급, BeatTake, 꼬꼬마 박자 원정대, FlowMES, EMS, 이커머스, Support Desk, 이음, Video Translator
 - 추가: Synapse, 여기 한국, LangGraph RAG, 하루 기록
 - 목록: `index.html`
 - 독립 상세: `projects/<id>/index.html`
@@ -12,6 +12,8 @@
 ## 상세 소개의 구성
 
 문제와 사용 맥락, 주요 기능과 사용자 흐름, 아키텍처, 프로젝트별 설계 사례, 본인 역할과 AI 지원 범위, 검증 근거와 한계, 공개 출처를 담았습니다. 웹과 PDF는 같은 원문을 읽습니다. 원본 저장소의 과거 검사 기록을 이번 사이트의 재실행 결과로 표시하지 않습니다.
+
+2026-11-30 갱신: 픽셀 오피스를 첫 번째로 배치하고 세 대회 프로젝트의 소개를 정리했습니다. 꼬꼬마 박자 원정대는 소스 저장소와 플레이 배포 저장소(rhythm-hero-test)를 하나의 프로젝트로 소개하며, 실제 화면 6장·개발 사례·플레이·아트북 링크와 개별 PDF를 추가했습니다.
 
 2026-11-24 갱신: BeatTake의 한국어 스크린샷, 웹 데모, Android APK 안내와 개발 사례를 추가했습니다. Synapse 상세 페이지에는 Flutter 디자인 시안 데모를 연결했습니다.
 
@@ -40,6 +42,7 @@ http://127.0.0.1:8080/ 에서 확인합니다. 루트 기준 경로를 사용하
 - `data/details/flowmes.json`: FlowMES의 업무 흐름·설계 판단·최종 검사와 알려진 제한.
 - `data/details/beattake.json`: BeatTake의 사용 흐름·구현 사례·검증 기록.
 - `data/details/quality-workflow.json`: 품질팀 업무 흐름과 회수·재공급 설계 사례, 대회 성과 및 공개본 검증.
+- `data/details/kkokkoma.json`: 2026 saaskr 게임 어워드 출품용 게임의 흐름·개발 사례·검사 기록.
 - `data/assets.json`: 이미지 파일·원본 주소·캡션.
 - `tools/build.mjs`: 목록·상세·보관 페이지·사이트맵과 PDF용 공통 JSON 생성.
 - `tools/build_pdfs.py`: 같은 상세 원문을 자동 페이지 나눔으로 PDF 조판.

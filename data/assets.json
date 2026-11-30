@@ -596,5 +596,59 @@
     ],
     "readme": "https://github.com/MaoEmong/emong-quality-workflow/blob/main/README.md",
     "branch": "main"
+  },
+  "kkokkoma-beat-expedition": {
+    "readme": "https://github.com/MaoEmong/kkokkoma-beat-expedition/blob/main/README.md",
+    "branch": "main",
+    "images": [
+      {
+        "file": "title-menu.png",
+        "source": "https://raw.githubusercontent.com/MaoEmong/kkokkoma-beat-expedition/4f2a0fb2929596e653f3a3b9e83812a9bd01172d/docs/screenshots/title-menu.png",
+        "alt": "꼬꼬마 박자 원정대 · 타이틀과 시작 메뉴",
+        "path": "/assets/images/kkokkoma-1.webp",
+        "width": 1280,
+        "height": 720
+      },
+      {
+        "file": "battle_t5.png",
+        "source": "https://raw.githubusercontent.com/MaoEmong/kkokkoma-beat-expedition/4f2a0fb2929596e653f3a3b9e83812a9bd01172d/docs/screenshots/battle_t5.png",
+        "alt": "제3막 전투 · 힐러·법사·용사의 서로 다른 박자 줄",
+        "path": "/assets/images/kkokkoma-2.webp",
+        "width": 1280,
+        "height": 720
+      },
+      {
+        "file": "join_mage.png",
+        "source": "https://raw.githubusercontent.com/MaoEmong/kkokkoma-beat-expedition/4f2a0fb2929596e653f3a3b9e83812a9bd01172d/docs/screenshots/join_mage.png",
+        "alt": "제2막 · 법사가 동료로 합류하는 대화",
+        "path": "/assets/images/kkokkoma-3.webp",
+        "width": 1280,
+        "height": 720
+      },
+      {
+        "file": "battle_boss.png",
+        "source": "https://raw.githubusercontent.com/MaoEmong/kkokkoma-beat-expedition/4f2a0fb2929596e653f3a3b9e83812a9bd01172d/docs/screenshots/battle_boss.png",
+        "alt": "제4막 · 마왕과의 리듬 전투",
+        "path": "/assets/images/kkokkoma-4.webp",
+        "width": 1280,
+        "height": 720
+      },
+      {
+        "file": "mg_bridge.png",
+        "source": "https://raw.githubusercontent.com/MaoEmong/kkokkoma-beat-expedition/4f2a0fb2929596e653f3a3b9e83812a9bd01172d/docs/screenshots/mg_bridge.png",
+        "alt": "미니게임 · 박자를 맞춰 흔들다리 건너기",
+        "path": "/assets/images/kkokkoma-5.webp",
+        "width": 1280,
+        "height": 720
+      },
+      {
+        "file": "photo_perfect.png",
+        "source": "https://raw.githubusercontent.com/MaoEmong/kkokkoma-beat-expedition/4f2a0fb2929596e653f3a3b9e83812a9bd01172d/docs/screenshots/photo_perfect.png",
+        "alt": "엔딩 · 박자에 맞춰 찍은 단체사진",
+        "path": "/assets/images/kkokkoma-6.webp",
+        "width": 1280,
+        "height": 720
+      }
+    ]
   }
 }
